@@ -26,6 +26,7 @@ import CategoriesDefinitionComponent from "../CategoriesDefinitionComponent";
 import ImportUnannotatedData from "../ImportUnannotatedData";
 import ManageUploadedUnannotatedDataComponent from "../ManageUploadedUnannotatedDataComponent";
 import ExportDataComponent from "../ExportDataComponent";
+import InviteAnnotatorsComponent from "../InviteAnnotatorsComponent";
 
 export default function ProjectHomeComponent({ projectURL }) {
   const [project, setProject] = useState([]);
@@ -168,6 +169,22 @@ export default function ProjectHomeComponent({ projectURL }) {
             </AccordionPanel>
           </AccordionItem>
         ) : null}
+        <AccordionItem>
+          <AccordionButton>
+            <Box as="span" flex="1" textAlign="left">
+              <Text fontSize="3xl" fontFamily="Lato">
+                Invite Annotators
+              </Text>
+              <Text fontSize="1xl" fontFamily="Lato">
+                Invite annotators by email — their ratings are tracked individually
+              </Text>
+            </Box>
+            <AccordionIcon />
+          </AccordionButton>
+          <AccordionPanel>
+            <InviteAnnotatorsComponent projectURL={projectURL} />
+          </AccordionPanel>
+        </AccordionItem>
         <AccordionItem>
           <AccordionButton>
             <Box as="span" flex="1" textAlign="left">
