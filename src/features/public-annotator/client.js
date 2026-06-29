@@ -45,7 +45,7 @@ const buildPublicAnnotatorClient = (baseURL) => {
 };
 
 const testingURL = "http://localhost:8000/api";
-const deploymentURL = "RENDER_URL_PLACEHOLDER/api"; // Replace with your Render URL after deployment
+const deploymentURL = "https://geez-annotation-backend.onrender.com/api"; // Replace with your Render URL after deployment
 const testing = false;
 
 export const client = buildPublicAnnotatorClient(
