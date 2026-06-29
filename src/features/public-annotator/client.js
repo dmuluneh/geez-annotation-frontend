@@ -41,12 +41,11 @@ const buildPublicAnnotatorClient = (baseURL) => {
     validateStatus: (status) => 200 <= status && status < 300,
   };
   const client = axios.create(config);
-  //   return client;
   return configureClient(client);
 };
 
 const testingURL = "http://localhost:8000/api";
-const deploymentURL = "https://mt.annopedia.marekmasiak.tech/api";
+const deploymentURL = "RENDER_URL_PLACEHOLDER/api"; // Replace with your Render URL after deployment
 const testing = false;
 
 export const client = buildPublicAnnotatorClient(
